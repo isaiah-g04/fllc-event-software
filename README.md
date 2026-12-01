@@ -9,12 +9,14 @@ Run your FIRST LEGO League Challenge event from one laptop. Volunteers use brows
 | Platform | Download | Status |
 | --- | --- | --- |
 | Windows 10/11, Intel/AMD 64-bit | [Download Windows ZIP](https://github.com/isaiah-g04/fllc-event-software/releases/download/v2.9.1/FLL-Event-Control-2.9.1-Windows.zip) | Stable 2.9.1 |
-| Mac with Apple Silicon (M-series) | Mac preview being prepared | Not yet released |
-| Mac with Intel processor | Mac preview being prepared | Not yet released |
+| Mac with Apple Silicon (M-series) | [Download Apple Silicon DMG](https://github.com/isaiah-g04/fllc-event-software/releases/download/v2.10.0-beta.1/FLL-Event-Control-2.10.0-beta.1-mac-arm64.dmg) | Preview · macOS 13+ |
+| Mac with Intel processor | [Download Intel DMG](https://github.com/isaiah-g04/fllc-event-software/releases/download/v2.10.0-beta.1/FLL-Event-Control-2.10.0-beta.1-mac-x64.dmg) | Preview · macOS 13+ |
 
 [All releases and release notes](https://github.com/isaiah-g04/fllc-event-software/releases)
 
 **Download the application asset, not GitHub's “Source code” ZIP.** The source ZIP contains these documentation files, not the runnable application. Event operators do not need Node.js or a terminal.
+
+Mac users: follow [Mac setup](docs/MAC-SETUP.md). Initial Mac previews are not notarized by Apple and may need per-app macOS or school IT approval before opening.
 
 ## Start an event
 
@@ -80,6 +82,6 @@ Include the application version, Windows/macOS version, the page or action invol
 
 ## Project status
 
-Windows 2.9.1 is the current stable release. Intel and Apple Silicon Mac builds are being prepared and will be clearly marked as previews until they have passed platform checks and event-operator rehearsal. New releases include their own change notes and SHA-256 checksums.
+Windows 2.9.1 is the current stable release. Native Intel and Apple Silicon Mac previews (2.10.0-beta.1) have passed 105 automated tests and packaged-app checks on their matching Mac build hosts. They require macOS 13 or later and are not notarized. Rehearse on the actual event equipment before event use. New releases include their own change notes and SHA-256 checksums.
 
 This is independently developed event software, not an official FIRST or LEGO product. FIRST and LEGO names and season artwork belong to their respective owners. Rehearse the actual event equipment and have event officials verify season scoring and judging procedures before tournament use.

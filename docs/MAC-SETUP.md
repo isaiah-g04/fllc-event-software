@@ -1,8 +1,8 @@
 # Mac preview
 
-A native macOS release is being prepared for both Apple Silicon (M-series) and Intel Macs. A Windows EXE cannot be opened directly in macOS. Until the Mac preview is published, a Mac can view event webpages served by a Windows host on the same reachable network.
+Native macOS previews are available for both Apple Silicon (M-series) and Intel Macs. Both require macOS 13 or later. [Download the preview](https://github.com/isaiah-g04/fllc-event-software/releases/tag/v2.10.0-beta.1). A Windows EXE cannot be opened directly in macOS. Until the Mac preview is published, a Mac can view event webpages served by a Windows host on the same reachable network.
 
-## When preview downloads become available
+## Install the preview
 
 1. In **Apple menu > About This Mac**, look for **Chip** (Apple Silicon) or **Processor** (Intel).
 2. Download the matching Mac DMG from the release marked Preview.
